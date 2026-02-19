@@ -229,10 +229,12 @@ body {
   left: -9px;
   box-shadow: 1px 5px 0 -3px var(--black);
 }
+
 .courage .head .eye-container.right::before {
   left: 48px;
   box-shadow: -1px 5px 0 -3px var(--black);
 }
+
 .courage .head .eye-container .eye {
   width: 46px;
   height: 95px;
@@ -243,6 +245,7 @@ body {
   box-sizing: border-box;
   overflow: hidden;
 }
+
 .courage .head .eye-container .eye::before {
   content: '';
   width: 9px;
