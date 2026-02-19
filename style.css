@@ -258,6 +258,7 @@ body {
   -webkit-animation: move 0.2s infinite ease-in-out;
   animation: move 0.2s infinite ease-in-out;
 }
+
 .courage .head .eye-container .eye::after {
   content: '';
   width: 100%;
@@ -270,10 +271,12 @@ body {
   -webkit-animation: blink 8s infinite ease-in-out;
   animation: blink 8s infinite ease-in-out;
 }
+
 .courage .head .eye-container .eye .blood-vessel {
   position: absolute;
   background-color: var(--cian);
 }
+
 .courage .head .eye-container .eye.left {
   left: -6px;
   border-radius: 60% 40% 50% 50%/50% 30% 70% 50%;
